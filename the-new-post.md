@@ -1,4 +1,4 @@
-To include a new spot into the repository, all you have to do is to create a new post mark down file and add it into the repository. 
+To include a new spot into the repository, you create a new Markdown file of type _post_ and add it into the repository. 
 
 # 1. file naming
 
@@ -47,8 +47,17 @@ contributor_ig_handle:
 
 | key | type | description |
 |---|---|---|
-| title | required | the role played by the file when rendering. In this case, always have _post_|
-
-
+| layout | required | The role played by the file when rendering. In this case, always have _post_|
+| title | required | The name of the spot you would like to share. This name will be displayed in the homepage |
+| city | optional | Name of city where the spot is located |
+| country | optional | Name of country where the spot is located |
+| continent | optional | Name of continent where the spot is located |
+| ig_hangle | optional | The Instagram handle of the spot your are sharing. This will be used in the caption if you share a photo the the spot|
+| tags | optional | A list of words that describe the spot and that may help others finding it in the internal search tool | 
+| location_type | required | The type of spot you are sharing. These are the options: *rentals*, *coworking*, *cafe*, *coliving* and *library* | 
+| location_embed | required | The Google Maps (or similar) `<iframe>` to embed the location of the spot | 
+| speed_embed | optional | The Speedtest.net (or similar) `<iframe>` to embed the results of an internet speed test done at the spot |
+| contributor_gh_username | optional | Ýour github username, to give you credit for the contribution on the site's post |
+| contributor_ig_handle | optional | Ýour Instagram handle, to give you credit for the contribution on the Instagram post if you share a picture  |
 
 
