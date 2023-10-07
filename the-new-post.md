@@ -60,4 +60,11 @@ contributor_ig_handle:
 | contributor_gh_username | optional | Ýour github username, to give you credit for the contribution on the site's post |
 | contributor_ig_handle | optional | Ýour Instagram handle, to give you credit for the contribution on the Instagram post if you share a picture  |
 
+# 3. location
+
+All Markdown files of type _post_ go into the `_posts` [folder](https://github.com/thenomadwork/thenomadwork.github.io/tree/main/_posts).
+
+Seen from your local copy of the repository, using VS Code:
+
+![image](https://github.com/thenomadwork/thenomadwork.github.io/assets/108949175/0319a753-2e58-41f7-b756-610ea155f278)
 
