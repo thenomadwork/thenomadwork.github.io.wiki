@@ -1,16 +1,9 @@
 # Welcome to thenomad.work wiki!
 
-> ---
-> layout: 
-> title: 
-> city: 
-> country: 
-> continent: 
-> ig_handle: 
-> tags: []
-> location_type: 
-> location_embed:    
-> speed_embed: 
-> contributor_gh_username: 
-> contributor_ig_handle: 
-> ---
+## Sharing a Spot
+
+The following is a guide on how to share a spot with us. 
+
+1. Add a New Post
+
+Create a markdown file. The naming of the file will be of the format 
