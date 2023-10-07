@@ -20,9 +20,11 @@ The filename ends with an extension, which specifies the file type and format. I
 
 # 2. contents
 
-The contents of the Markdown file are the following:
+The contents of the Markdown file are nothing more than the "front matter", the meta data section of a Markdown file. This information is used to provide metadata that can be used by Jekyll to generate the posts content.
 
-```markdown
+## 2.1 metadata structure
+
+```yaml
 
 ---
 layout: 
@@ -40,3 +42,13 @@ contributor_ig_handle:
 ---
 
 ```
+
+## 2.1 attributes
+
+| key | type | description |
+|---|---|---|
+| title | required | the role played by the file when rendering. In this case, always have _post_|
+
+
+
+
