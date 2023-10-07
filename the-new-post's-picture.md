@@ -24,5 +24,10 @@ For more on the topic, checkout out the example in the FAQ page.
 
 Do not share something that Instagram (and your mom) would not approve of. When in doubt, checkout the [Instagram guidelines](https://help.instagram.com/477434105621119). Or ask your mom. 
 
+# 3. location
 
+All image files go into the `assets\img\` [folder](https://github.com/thenomadwork/thenomadwork.github.io/tree/main/assets/img). 
 
+Seen from your local copy of the repository, using VS Code:
+
+![image](https://github.com/thenomadwork/thenomadwork.github.io/assets/108949175/4325e79a-26a2-454f-984a-a290d62c8561)
