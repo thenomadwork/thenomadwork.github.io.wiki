@@ -1,9 +1,5 @@
 # Welcome to thenomad.work wiki!
 
-## Sharing a Spot
+If it is your first time working with GitHub, here is a brief example on [how to contribute to a repository](https://youtu.be/yr6IzOGoMsQ?feature=shared).
 
-The following is a guide on how to share a spot with us. 
-
-1. Add a New Post
-
-Create a markdown file. The naming of the file will be of the format 
+To add a new spot, you simply need to add a new post. If you would like to add a picture, the would need to add a new picture. 
